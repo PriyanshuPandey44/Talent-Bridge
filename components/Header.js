@@ -9,7 +9,7 @@ export default function Header() {
   return (
     <header>
       <div className="w nav">
-        <Link className="logo" href="/" onClick={c}><i>⌁</i>Talent Bridge</Link>
+        <Link className="logo" href="/" onClick={c} aria-label="Talent Bridge home"><img src="/logo-icon.png" alt="" /><span>Talent<b>Bridge</b></span></Link>
         <nav aria-label="Main">
           <ul className={open ? 'open' : ''}>
             <li className="dd"><Link href="/services" onClick={c}>Services ▾</Link>

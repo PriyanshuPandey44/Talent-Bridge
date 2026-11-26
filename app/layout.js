@@ -5,8 +5,8 @@ export const metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: 'Talent Bridge | Recruitment & Placement Agency in India', template: '%s | Talent Bridge' },
   description: 'Talent Bridge connects Indian companies with pre-screened talent across IT, BFSI, sales, HR and operations, and helps job seekers find the right role.',
-  openGraph: { type: 'website', siteName: 'Talent Bridge', locale: 'en_IN' },
-  icons: { icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌉</text></svg>" },
+  openGraph: { type: 'website', siteName: 'Talent Bridge', locale: 'en_IN', title: 'Talent Bridge | Recruitment & Placement Agency in India', description: 'Connecting talent with opportunities across India.' },
+  twitter: { card: 'summary_large_image' },
 };
 export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 

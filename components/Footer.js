@@ -7,7 +7,7 @@ export default function Footer() {
     <>
       <footer>
         <div className="w foot">
-          <div><b className="flogo">Talent Bridge</b><p>Recruitment & placement partner for Indian businesses and professionals.</p>
+          <div><img className="flogo-img" src="/logo-white.png" alt="Talent Bridge: connecting talent with opportunities" /><p>Recruitment & placement partner for Indian businesses and professionals.</p>
             <Link className="btn b1" href="/hire-talent" style={{ marginTop: 10 }}>Hire Talent</Link></div>
           <div><b>Company</b><Link href="/about">About</Link><Link href="/jobs">Jobs</Link><Link href="/contact">Contact</Link><Link href="/privacy-policy">Privacy Policy</Link></div>
           <div><b>Services</b>{SERVICES.map((s) => <Link key={s.title} href="/services">{s.title}</Link>)}</div>
